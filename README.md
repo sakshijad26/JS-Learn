@@ -1,2 +1,2 @@
 # JS-Learn
-Coce repo for javascript
+Code repo for javascript
